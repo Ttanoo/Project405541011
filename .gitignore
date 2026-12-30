@@ -1,15 +1,8 @@
-# Build artifacts
 /build/
 *.o
 *.exe
-/electrolab.exe
-/electrolab_tests.exe
-
-# Temporary files
 /circuit.txt
 .env
-
-# IDE
 .vscode/
 .idea/
 *.user

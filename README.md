@@ -19,3 +19,5 @@ g++ -std=c++17 -Wall -Wextra -pedantic src/main.cpp -o electrolab.exe
 
 ## Versions
 - **v0.1:** Basic voltage and resistance calculations.
+
+- **v0.2:** Interactive menu and repeated calculations.
