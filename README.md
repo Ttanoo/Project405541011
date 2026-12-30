@@ -1,26 +1,21 @@
-# 405541011
+# ElectroLab
 
+A C++17 project for basic DC resistor circuit analysis.
 
-# ElectroLab — تحلیل مدار مقاومت
+# Units
 
-پروژه درس مبانی کامپیوتر و برنامه‌نویسی (ElectroLab / C++17)
+- Voltage: Volt (V)
+- Resistance: Ohm (Ω)
+- Current: Ampere (A)
+- Power: Watt (W)
 
-برنامه‌ای برای تحلیل مدارهای DC مقاومت (سری و موازی) که ولتاژ و مقاومت‌ها را از کاربر می‌گیرد و جریان (A) و توان (W) را محاسبه و نمایش می‌دهد.
-
-## واحدها
-- ولتاژ (V): ولت
-- مقاومت (R): اهم (Ω)
-- جریان (I): آمپر (A)
-- توان (P): وات (W)
-
-## روش اجرا
+## Build & Run
 ```bash
 g++ -std=c++17 -Wall -Wextra -pedantic src/main.cpp -o electrolab.exe
 ```
-
-```
+```bash
 ./electrolab.exe
 ```
 
-## امکانات نسخه‌ها
-- v0.1: خواندن ولتاژ و یک مقاومت، محاسبه جریان و توان، اعتبارسنجی ورودی و مقاومت صفر
+## Versions
+- **v0.1:** Basic voltage and resistance calculations.
